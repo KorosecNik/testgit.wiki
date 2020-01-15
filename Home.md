@@ -18,11 +18,5 @@ We welcome your contributions and your feedback to this project is very valuable
 
 **USEFUL LINKS**
 * Contributor's Guide
-
 * Magento 2 Product Documentation
-
-
 * Magento 2 Technical Guidelines
-
-* Backward Compatibility Development Guide
-
